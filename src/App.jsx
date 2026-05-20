@@ -80,7 +80,7 @@ const PRODUCTS = [
     title: "Airuidu Water Flosser Portabel Lipat",
     description: "Oral Irrigator Elektrik Best Seller untuk Kebersihan Gigi & Mulut CF500",
     image: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2724548f31574926ad42ec9565af9c20~tplv-aphluv4xwc-crop-webp:600:600.webp",
-    category: "Beauty,Electronics",
+    category: "Electronics",
     productUrl: "https://vt.tokopedia.com/t/ZS9YAyEXbmUG5-K135B/",
     badge: "Recommended",
   },
